@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AIDriveAnalyzer/AIDriveAnalyzer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AIDriveAnalyzer.Tests/AIDriveAnalyzer.Tests.csproj" />
+  </Folder>
+</Solution>

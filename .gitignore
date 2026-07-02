@@ -1,0 +1,45 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+out/
+*.user
+*.userosscache
+
+# Logs
+logs/
+*.log
+
+# Secrets — never commit
+# Catch-all: ignora cualquier appsettings.<Entorno>.json (Development, Production, Local, Staging...)
+# pero mantiene el template versionado appsettings.json (solo placeholders).
+appsettings.*.json
+!appsettings.json
+credentials/
+.credentials/
+tokens/
+token.json
+*.pem
+*.key
+*.pfx
+*.p12
+service-account*.json
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.suo
+*.DotSettings.user
+
+# OS
+.DS_Store
+
+# Test results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+coverage/
